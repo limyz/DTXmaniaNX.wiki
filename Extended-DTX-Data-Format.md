@@ -129,7 +129,7 @@ Guitar Example of Valid Hold note
 ```
 #0022C 01
 #002C6 17
-#0032C 00000100
+#0032C 00000001
 ```
 This results in a press and Hold of B Y from starting of Bar 002 until 3/4th bar of Bar 003
 
@@ -139,7 +139,7 @@ Invalid Hold Note:
 #0022C 01
 #002C6 17
 #003C9 25 --> a Note Press G B Y in between a Hold Note
-#0032C 00000100
+#0032C 00000001
 ```
 The Hold Note is voided and will not appear in the game.
 
