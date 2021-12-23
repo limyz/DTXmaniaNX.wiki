@@ -111,8 +111,8 @@ E8: R G B Y P
 ### 2C-2D Hold Notes 
 Introduced in DTXManiaAL, Hold Notes are defined in 2 channels:
 
-2C = Guitar Hold Note
-2D = Bass Hold Note 
+2C = Guitar Hold Note  
+2D = Bass Hold Note  
 
 Logically, each hold note always has two types of markers: StartHold and EndHold. 
 The rules for a valid Hold Note is as follows:
