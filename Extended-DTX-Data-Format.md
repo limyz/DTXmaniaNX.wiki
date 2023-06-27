@@ -10,8 +10,8 @@ The original [DTXMania Wiki](https://osdn.net/projects/dtxmania/wiki/DTX%20data%
 1A - LeftCymbal/Crash 
 11 - HiHat (close)
 18 - HiHat (open)
-1C - LP (HH)
-1B - LeftBass
+1B - LP (HH)
+1C - LeftBass
 12 - Snare
 14 - HighTom
 13 - BassDrum
